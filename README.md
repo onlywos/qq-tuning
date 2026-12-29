@@ -1,3 +1,5 @@
+> **Warning:** This repository contains personalized fixes and tuning made specifically for my own Oppo A12 and my own setup. It is not a general release. Using it on another device or setup may break things, including boot failures. Use at your own risk; no support or guarantee is provided.
+
 # QQ Tuning
 
 KernelSU module for the Oppo A12 (3 GB RAM) running the QQ kernel

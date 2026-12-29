@@ -1,0 +1,6 @@
+id=qq_tuning
+name=QQ Tuning
+version=v1.9
+versionCode=10
+author=QQ
+description=zram 1.5GB zstd, swappiness 100, LMK multitasking, dirty 5/10
